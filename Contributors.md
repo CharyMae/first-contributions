@@ -8,6 +8,7 @@
 - [Andrea De Vita](https://github.com/nakfiejai-create)
 - [Kirtan Kyada](https://github.com/Kirtan026)
 - [Divye Garg](https://github.com/atheismisthesaviour)
+- [yeeciao](https://github.com/yeeciao)
 - [Pruthvi Krishna N G](https://github.com/pruthvikrishnang)
 - [Deepanshu Pandey] (https://github.com/dpanshupandey-19/first-contributions.git)
 - [Sharath B K](https://github.com/sharathbk910/first-contributions.git)
