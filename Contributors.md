@@ -10898,5 +10898,6 @@ C
 - [Bhupesh](https://www.linkedin.com/in/bhupesh-011194316/)
 - [Pradeep](https://github.com/Pradeeeeeeeep)
 - [cincikmaty-byte](https://github.com/cincikmaty-byte)
-[Sattwik Hiwale] (https://github.com/SattwikHiwale)
--[Ankita Priyadarsini Mallik] (https://github.com/ankita25-06) "This is my first contribution of the year" 
+- [Khushi](https://github.com/yadavkhushi-sketch)
+- [Sattwik Hiwale] (https://github.com/SattwikHiwale)
+- [Ankita Priyadarsini Mallik] (https://github.com/ankita25-06) "This is my first contribution of the year" 
